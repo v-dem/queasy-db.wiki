@@ -2,23 +2,34 @@
 
 # QuEasy PHP Framework - Database - Package Reference
 
-## `queasy\db\Db`
+## Namespace `queasy\db`
 
-* Inherits: `PDO`
+### Classes
 
-### Constants
+* `Connection`
+* `[Db](Db.md)`
+* `Field`
+* `Table`
 
-* `int` **RETURN_STATEMENT**
-* `int` **RETURN_ONE**
-* `int` **RETURN_ALL**
-* `int` **RETURN_VALUE**
+### Exceptions
 
-### Methods
+* `DbException`
 
-* **__construct** ( `mixed` $configOrDsn = _null_, `string` $user = _null_, `string` $password = _null_, `array` $options = _null_ )
-* **setLogger** ( `LoggerInterface` $logger ) : `void`
-* **table** ( `string` $name ) : `Table`
-* **run** ( `string` $sql, `array` $params = _array()_, `array` $options = _array()_ ) : `PDOStatement`
-* **id** ( `string` $sequence = _null_ ) : `string`
-* **trans** ( `callable` $func ) : `void`
+## Namespace `queasy\db\query`
 
+### Classes
+
+* `AbstractQuery`
+* `BatchInsertQuery`
+* `BatchNamedInsertQuery`
+* `BatchSeparatelyNamedInsertQuery`
+* `CountQuery`
+* `CustomQuery`
+* `DeleteQuery`
+* `QueryInterface`
+* `Query`
+* `SelectQuery`
+* `SingleInsertQuery`
+* `SingleNamedInsertQuery`
+* `TableQuery`
+* `UpdateQuery`
