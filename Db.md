@@ -2,13 +2,13 @@
 
 # QuEasy PHP Framework - Database - Package Reference
 
-## `queasy\db\Db`
+## Class `queasy\db\Db`
 
 * Inherits: `PDO`
 
 ### Constants
 
-* `int` **RETURN_STATEMENT**
+* `<sub>int</sub>` `**RETURN_STATEMENT**`
 * `int` **RETURN_ONE**
 * `int` **RETURN_ALL**
 * `int` **RETURN_VALUE**
