@@ -8,10 +8,10 @@
 
 ### Constants
 
-* RETURN_STATEMENT
-* RETURN_ONE
-* RETURN_ALL
-* RETURN_VALUE
+* **RETURN_STATEMENT**
+* **RETURN_ONE**
+* **RETURN_ALL**
+* **RETURN_VALUE**
 
 ### Methods
 
