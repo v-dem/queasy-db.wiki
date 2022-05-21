@@ -7,7 +7,7 @@
 ### Classes
 
 * `Connection`
-* [`Db`](../Db.md)
+* [`Db`](../wiki/Db.md)
 * `Field`
 * `Table`
 
