@@ -1,24 +1,24 @@
 ### `v-dem/queasy-db`
 
-# QuEasy Database Package Reference
+# QuEasy PHP Framework - Database - Package Reference
 
-## queasy\db\Db
+## `queasy\db\Db`
 
-* Inherits: PDO
+* Inherits: `PDO`
 
 ### Constants
 
-* **RETURN_STATEMENT**
-* **RETURN_ONE**
-* **RETURN_ALL**
-* **RETURN_VALUE**
+* `int` **RETURN_STATEMENT**
+* `int` **RETURN_ONE**
+* `int` **RETURN_ALL**
+* `int` **RETURN_VALUE**
 
 ### Methods
 
-* **__construct** ( `$configOrDsn` = _null_, `$user` = _null_, `$password` = _null_, _array_ `$options` = _null )_
-* **setLogger** ( _LoggerInterface_ `$logger` )
-* **table** ( `$name` )
-* **run** ( `$sql`, _array_ `$params` = _array()_, _array_ `$options` = _array()_ )
-* **id** ( `$sequence` = _null_ )
-* **trans** ( `$func` )
+* **__construct** ( `mixed` $configOrDsn = _null_, `string` $user = _null_, `string` $password = _null_, `array` $options = _null_ )
+* **setLogger** ( `LoggerInterface` $logger )
+* **table** ( `string` $name )
+* **run** ( `string` $sql, `array` $params = _array()_, `array` $options = _array()_ )
+* **id** ( `string` $sequence = _null_ )
+* **trans** ( `callable` $func )
 
