@@ -8,7 +8,7 @@
 
 ### Constants
 
-* `<sub>int</sub>` `**RETURN_STATEMENT**`
+* <sub>`int`</sub> **`RETURN_STATEMENT`**
 * `int` **RETURN_ONE**
 * `int` **RETURN_ALL**
 * `int` **RETURN_VALUE**
