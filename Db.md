@@ -17,17 +17,53 @@
 
 #### **`__construct`**
 
-Arguments:
+##### Arguments
 
 * <sub>`mixed`</sub> `$configOrDsn` = `_null_`
 * <sub>`string`</sub> `$user` = `_null_`
 * <sub>`string`</sub> `$password` = `_null_`
 * <sub>`array`</sub> `$options` = `_null_`
 
+##### Throws
 
-* **`setLogger`** ( `LoggerInterface` $logger ) : `void`
-* **`table`** ( `string` $name ) : `Table`
-* **`run`** ( `string` $sql, `array` $params = _array()_, `array` $options = _array()_ ) : `PDOStatement`
-* **`id`** ( `string` $sequence = _null_ ) : `string`
-* **`trans`** ( `callable` $func ) : `void`
+* `DbException`
+* `InvalidArgumentException`
+
+#### **`setLogger`**
+
+##### Arguments
+
+* <sub>`LoggerInterface`</sub> `$logger`
+
+#### **`table`**
+
+##### Arguments
+
+* <sub>`string`</sub> `$name`
+
+##### Returns <sub>`Table`</sub>
+
+#### **`run`**
+
+##### Arguments
+
+* <sub>`string`</sub> `$sql`
+* <sub>`array`</sub> `$params` = `_array()_`
+* <sub>`array`</sub> `$options` = `_array()_`
+
+##### Returns <sub>`PDOStatement`</sub>
+
+#### **`id`**
+
+##### Arguments
+
+* <sub>`string`</sub> `$sequence` = `_null_`
+
+##### Returns <sub>`string`</sub>
+
+#### **`trans`**
+
+##### Arguments
+
+* <sub>`callable`</sub> `$func`
 
