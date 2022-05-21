@@ -16,9 +16,9 @@
 ### Methods
 
 * **__construct** ( `mixed` $configOrDsn = _null_, `string` $user = _null_, `string` $password = _null_, `array` $options = _null_ )
-* `void` **setLogger** ( `LoggerInterface` $logger )
-* `Table` **table** ( `string` $name )
-* `PDOStatement` **run** ( `string` $sql, `array` $params = _array()_, `array` $options = _array()_ )
-* `string` **id** ( `string` $sequence = _null_ )
-* `void` **trans** ( `callable` $func )
+* **setLogger** ( `LoggerInterface` $logger ) : `void`
+* **table** ( `string` $name ) : `Table`
+* **run** ( `string` $sql, `array` $params = _array()_, `array` $options = _array()_ ) : `PDOStatement`
+* **id** ( `string` $sequence = _null_ ) : `string`
+* **trans** ( `callable` $func ) : `void`
 
