@@ -1,4 +1,4 @@
-### Db
+### `v-dem/queasy-db`
 
 # QuEasy PHP Framework - Database - Package Reference
 
